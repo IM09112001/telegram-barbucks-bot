@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Отображение стикеров Telegram</title>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <link rel="stylesheet" href="https://telegram.org/css/sticker.css" />
+
+</head>
+<body>
+  <div id="stickers-container"></div>
+  <div class="telegram-sticker" data-telegram-post="openai/123">
+    <picture>
+    <source type="application/x-tgsticker" srcset="tgs/TheFoods_file_127572675.tgs">
+    </picture>
+  </div>
+
+
+
+<!--  <script>-->
+<!--    // Замените <YOUR_API_KEY> на ваш собственный API-ключ Telegram Sticker API-->
+<!--    const apiKey = "1767227504:AAFNZjlAz75STG3DK5dfIfjaYfPkOOLzwnQ";-->
+<!--    // Замените <STICKER_SET_ID> на идентификатор набора стикеров, который вы хотите отобразить-->
+<!--    const stickerSetId = "TheFoods";-->
+
+<!--    const apiUrl = `https://api.telegram.org/bot${apiKey}/getStickerSet?name=${stickerSetId}`;-->
+
+<!--    // Получение информации о наборе стикеров с API-->
+<!--    $.getJSON(apiUrl, function(data) {-->
+<!--      const stickers = data.result.stickers;-->
+<!--      const stickersContainer = $("#stickers-container");-->
+
+<!--      // Отображение каждого стикера-->
+<!--      stickers.forEach(function(sticker) {-->
+<!--        const stickerUrl = sticker.file_path;-->
+<!--        const imgTag = `<img src="https://api.telegram.org/file/bot${apiKey}/${stickerUrl}" alt="${sticker.emoji}">`;-->
+
+<!--        stickersContainer.append(imgTag);-->
+<!--      });-->
+<!--    });-->
+<!--  </script>-->
+<script src="https://telegram.org/js/telegram.js"></script>
+
+</body>
+</html>
